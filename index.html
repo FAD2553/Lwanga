@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joyeux Anniversaire Mon Amour ❤️</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.iife.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        .dancing-font {
+            font-family: 'Dancing Script', cursive;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        .floating-hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+        .heart {
+            position: absolute;
+            opacity: 0.6;
+            animation: float linear infinite;
+        }
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) scale(0);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-20vh) scale(1);
+                opacity: 0;
+            }
+        }
+        .poppins-font {
+            font-family: 'Poppins', sans-serif;
+        }
+        .heart-beat {
+            animation: heartbeat 1.5s ease-in-out infinite;
+            filter: drop-shadow(0 0 8px rgba(165, 180, 252, 0.6));
+        }
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+            filter: drop-shadow(0 0 6px rgba(165, 180, 252, 0.5));
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        body {
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-b from-indigo-900 to-purple-900 min-h-screen poppins-font text-white relative">
+    <div class="floating-hearts"></div>
+    <div class="container mx-auto px-4 py-12">
+        <!-- Header with floating animation -->
+        <header class="text-center mb-12" data-aos="fade-down">
+            <h1 class="text-4xl md:text-6xl font-bold text-purple-800 dancing-font mb-4">Joyeux 22 Ans Mon Amour ❤️</h1>
+            <div class="heart-beat inline-block">
+                <i data-feather="heart" class="w-16 h-16 text-indigo-300"></i>
+            </div>
+        </header>
+
+        <!-- Main content with elegant card -->
+        <main class="max-w-3xl mx-auto">
+            <div class="bg-black bg-opacity-30 rounded-2xl shadow-xl p-8 md:p-12 backdrop-blur-sm border border-indigo-300 border-opacity-30" data-aos="zoom-in">
+                <div class="text-center mb-8">
+                    <div class="floating inline-block">
+                        <i data-feather="gift" class="w-12 h-12 text-indigo-300"></i>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-semibold text-indigo-200 dancing-font mt-4">À toi, reine de mes pensées</h2>
+                </div>
+
+                <div class="space-y-6 text-indigo-100 text-lg leading-relaxed">
+                    <p>Mon cœur, en ce 4 septembre, je veux que tu saches à quel point je t'aime.</p>
+                    <p>Chaque année compte, mais toi tu comptes encore plus.</p>
+                    
+                    <div class="bg-indigo-900 bg-opacity-50 p-6 rounded-xl border-l-4 border-indigo-300">
+                        <p>Que tes 22 ans soient l'année où tu te construis un mental de reine : solide, digne et lumineux.</p>
+                    </div>
+                    
+                    <p>Je te souhaite d'arrêter de trop compter sur les gens. Le monde peut être fermé parfois, et personne ne reste pour l'éternité. Mais toi, tu peux rester pour toi-même : avance, fixe des objectifs clairs, et donne tout pour les atteindre. Tu es bien plus forte que tu ne le penses.</p>
+                    
+                    <p>Je te souhaite des anniversaires sans fin — de ceux qui marquent, pas seulement sur un calendrier, mais dans le cœur. Même si parfois tu ne le dis pas, je veux que tu sentes mon amour, aujourd'hui et chaque jour. <span class="text-red-500">❤️</span></p>
+                    
+                    <div class="bg-purple-900 bg-opacity-50 p-6 rounded-xl border-l-4 border-purple-300">
+                        <p>Merci pour tes qualités, tes bêtises, tes rires et tes leçons.</p>
+                        <p>J'espère le meilleur pour toi : la paix dans l'esprit, la force dans l'âme et la réussite dans tout ce que tu entreprends.</p>
+                        <p class="font-semibold text-purple-800">Rappelle-toi : tu peux tout créer, même ton propre monde.</p>
+                    </div>
+                    
+                    <p class="text-center text-2xl dancing-font text-indigo-200 mt-8">Je t'aime. Aujourd'hui, demain, et après-demain.</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Final message with confetti -->
+        <footer class="text-center mt-16">
+            <button class="bg-indigo-500 hover:bg-indigo-400 text-white font-bold py-3 px-6 rounded-full shadow-lg transition transform hover:scale-105 flex items-center mx-auto border border-indigo-300">
+                <a href="celeb.html">Clique ici pour une surprise !</a>
+            </button>
+        </footer>
+    </div>
+
+    <!-- Confetti effect -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.4.0/dist/confetti.browser.min.js"></script>
+    <script>
+        function createHearts() {
+            const container = document.querySelector('.floating-hearts');
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+            heart.style.animationDuration = (Math.random() * 10 + 5) + 's';
+            heart.style.animationDelay = (Math.random() * 2) + 's';
+            container.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 10000);
+        }
+
+        function confetti() {
+            // Multiple firework effects
+            const colors = ['#ff0000', '#ff69b4', '#ff1493', '#ff00ff', '#ff6347'];
+            
+            function firework() {
+                confetti({
+                    particleCount: 150,
+                    spread: 100,
+                    origin: { 
+                        x: Math.random(),
+                        y: Math.random() 
+                    },
+                    colors: colors,
+                    shapes: ['circle', 'heart']
+                });
+            }
+            
+            // Launch multiple fireworks
+            for(let i = 0; i < 10; i++) {
+                setTimeout(firework, i * 300);
+            }
+            
+        }
+        
+        // Initialize feather icons
+        feather.replace();
+        
+        // Create floating hearts
+        setInterval(createHearts, 300);
+        
+        // Add event listener to button
+        document.getElementById('surpriseBtn').addEventListener('click', function() {
+            // First show the celebration text
+            const celebrationText = document.createElement('div');
+            celebrationText.className = 'fixed inset-0 flex items-center justify-center z-50';
+            celebrationText.innerHTML = `
+                <h1 class="text-6xl md:text-8xl font-bold text-center text-white dancing-font opacity-0" 
+                    style="text-shadow: 0 0 20px rgba(255,255,255,0.8);">
+                    Joyeux anniversaire Lwanga ❤️
+                </h1>
+            `;
+            document.body.appendChild(celebrationText);
+            
+            // Animate text
+            anime({
+                targets: celebrationText.querySelector('h1'),
+                opacity: [0, 1],
+                scale: [0.5, 1.2, 1],
+                duration: 2000,
+                easing: 'easeOutElastic'
+            });
+            
+            // Then trigger confetti after a small delay
+            setTimeout(confetti, 500);
+            
+            // Remove text after animation
+            setTimeout(() => {
+                celebrationText.remove();
+            }, 5000);
+        });
+        
+        // Simple animation for elements
+        document.addEventListener('DOMContentLoaded', function() {
+            anime({
+                targets: '.floating',
+                translateY: [-10, 10],
+                duration: 3000,
+                direction: 'alternate',
+                loop: true,
+                easing: 'easeInOutSine'
+            });
+        });
+    </script>
+</body>
+</html>
